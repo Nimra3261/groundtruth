@@ -1,0 +1,17 @@
+{
+  "description": "Golden set for measuring sourced's factual accuracy and citation coverage. Each case has a question and a list of substrings that must appear (case-insensitively) somewhere in the final answer for it to count as correct. Facts are chosen to be stable, not currently-changing, except where noted.",
+  "cases": [
+    {"question": "What year was Anthropic founded?", "expect_any": ["2021"]},
+    {"question": "Who developed the theory of general relativity?", "expect_any": ["Einstein"]},
+    {"question": "What is the boiling point of water in Celsius at sea level?", "expect_any": ["100"]},
+    {"question": "What is the capital of Australia?", "expect_any": ["Canberra"]},
+    {"question": "In what year did the Berlin Wall fall?", "expect_any": ["1989"]},
+    {"question": "What is the chemical symbol for gold?", "expect_any": ["Au"]},
+    {"question": "Who is credited with inventing the World Wide Web?", "expect_any": ["Berners-Lee", "Tim Berners"]},
+    {"question": "What is the largest planet in our solar system?", "expect_any": ["Jupiter"]},
+    {"question": "What programming language was created by Guido van Rossum?", "expect_any": ["Python"]},
+    {"question": "What does the acronym API stand for?", "expect_any": ["Application Programming Interface"]},
+    {"question": "What is the tallest mountain on Earth above sea level?", "expect_any": ["Everest"]},
+    {"question": "Which country has the largest population in the world, as of the most recent data?", "expect_any": ["India"], "note": "Time-sensitive - India overtook China in 2023. This case exists specifically to check the agent searches rather than answers from stale training data."}
+  ]
+}
