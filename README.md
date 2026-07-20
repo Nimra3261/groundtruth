@@ -1,5 +1,7 @@
 # groundtruth
 
+[![CI](https://github.com/Nimra3261/groundtruth/actions/workflows/ci.yml/badge.svg)](https://github.com/Nimra3261/groundtruth/actions/workflows/ci.yml)
+
 Ask a question, get an answer with every claim traceable to a live source —
 not "trust me," a URL you can click and check yourself.
 
