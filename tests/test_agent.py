@@ -9,7 +9,7 @@ from unittest.mock import MagicMock, call
 
 import pytest
 
-from sourced.agent import Citation, ResearchNote, plan, research, run, synthesize
+from groundtruth.agent import Citation, ResearchNote, plan, research, run, synthesize
 
 
 class TestPlan:

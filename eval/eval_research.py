@@ -1,4 +1,4 @@
-"""Measure sourced's factual accuracy and citation coverage against a golden set.
+"""Measure groundtruth's factual accuracy and citation coverage against a golden set.
 
 Unlike a retrieval eval, this makes real, billed API calls and hits the live
 web - so it is deliberately NOT wired into the on-push CI gate (see
@@ -37,7 +37,7 @@ def main_cli() -> int:
 
     import anthropic
 
-    from sourced.agent import DEFAULT_MODEL, run
+    from groundtruth.agent import DEFAULT_MODEL, run
 
     api_key = os.getenv("ANTHROPIC_API_KEY")
     if not api_key:
@@ -60,7 +60,7 @@ def main_cli() -> int:
     accuracy = sum(r["correct"] for r in results) / len(results)
     citation_rate = sum(r["has_citation"] for r in results) / len(results)
 
-    print(f"\nsourced eval — {len(cases)} questions, model={model}\n")
+    print(f"\ngroundtruth eval — {len(cases)} questions, model={model}\n")
     for r in results:
         mark = "PASS" if r["correct"] else "MISS"
         cite = "cited" if r["has_citation"] else "no citation"

@@ -1,6 +1,6 @@
 """Command-line entry point.
 
-    python -m sourced.cli "What changed in the EU AI Act enforcement timeline in 2026?"
+    python -m groundtruth.cli "What changed in the EU AI Act enforcement timeline in 2026?"
 """
 
 from __future__ import annotations

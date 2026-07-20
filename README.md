@@ -1,4 +1,4 @@
-# sourced
+# groundtruth
 
 Ask a question, get an answer with every claim traceable to a live source —
 not "trust me," a URL you can click and check yourself.
@@ -47,7 +47,7 @@ pip install -r requirements.txt
 ## Usage
 
 ```bash
-python -m sourced.cli "What changed in the EU AI Act enforcement timeline in 2026?"
+python -m groundtruth.cli "What changed in the EU AI Act enforcement timeline in 2026?"
 ```
 
 Progress streams to stderr as it plans and researches; the final answer and
